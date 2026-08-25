@@ -56,7 +56,7 @@ export default function Home() {
             <div className="flex flex-col items-center gap-10">
               {/* Main Title */}
               <div className="flex flex-col items-center gap-1 mt-4 justify-center">
-                <h1 className={`${minion.variable} text-5xl md:text-8xl lg:text-[92px] font-bold leading-tight`}
+                <h1 className={`${minion.variable} text-4xl md:text-6xl lg:text-7xl xl:text-8xl font-bold leading-tight`}
                 // style={{ fontFamily: 'Onest, -apple-system, Roboto, Helvetica, sans-serif' }}
 
                 >
@@ -69,7 +69,7 @@ export default function Home() {
                   className="text-lg md:text-2xl  mt-4 lg:text-[28px] text-white max-w-4xl leading-relaxed"
                   style={{ fontFamily: 'Onest, -apple-system, Roboto, Helvetica, sans-serif', lineHeight: '150%' }}
                 >
-                  Strategic recruitment and leadership advisory, bridging Dubai and London to deliver world-class talent solutions
+                  Strategic Recruitment & Leadership Advisory, Connecting Exceptional Talent with Leading Organisations Worldwide
                 </p>
               </div>
               {/* CTA Button */}

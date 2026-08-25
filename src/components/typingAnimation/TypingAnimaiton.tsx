@@ -40,7 +40,7 @@ export const SequentialTyping = ({ lines, speed = 100 }: TypingLineProps) => {
             {displayedLines.map((line, idx) => (
                 <p
                     key={idx}
-                    className={`leading-[100px] drop-shadow-2xl transition-opacity duration-300 ${minion.className}`}
+                    className={`leading-tight drop-shadow-2xl transition-opacity duration-300 ${minion.className}`}
                     style={{
                         color: idx === 1 ? "#2CC294" : "#D5EED7",
                         opacity: 1,
